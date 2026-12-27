@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Weather RecyclerView</string>
+    <string name="title">Погода в городах</string>
+</resources>
